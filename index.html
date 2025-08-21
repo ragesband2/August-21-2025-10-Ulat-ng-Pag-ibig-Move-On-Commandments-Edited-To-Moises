@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Ulat ng Pag-ibig: Move On Commandments</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #f5f5dc;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+            background: linear-gradient(135deg, #ff6b6b, #ffa07a);
+            color: white;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-style: italic;
+            opacity: 0.9;
+        }
+
+        .commandments-grid {
+            display: grid;
+            gap: 20px;
+        }
+
+        .commandment-card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .commandment-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+        }
+
+        .commandment-number {
+            font-size: 1.8em;
+            font-weight: bold;
+            color: #ff6b6b;
+            margin-right: 15px;
+        }
+
+        .commandment-title {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .commandment-text {
+            font-size: 1.1em;
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .summary {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease;
+            background: #f9f9f9;
+            border-top: 1px solid #eee;
+            padding-top: 0;
+        }
+
+        .summary.expanded {
+            max-height: 300px;
+            padding-top: 15px;
+        }
+
+        .play-button {
+            background: #4CAF50;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 0.9em;
+            transition: background 0.3s;
+            margin-top: 10px;
+        }
+
+        .play-button:hover {
+            background: #45a049;
+        }
+
+        .playing-indicator {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            background: #ff5722;
+            border-radius: 50%;
+            animation: pulse 1.5s infinite;
+            margin-left: 10px;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            color: #666;
+            font-size: 0.9em;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 10px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            .commandment-card {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>10 Ulat ng Pag-ibig: Move On Commandments</h1>
+            <p class="subtitle">Mga Alituntunin para sa Pag-Move On</p>
+        </header>
+
+        <main class="commandments-grid">
+            <!-- Utos 1 -->
+            <div class="commandment-card" data-commandment="1">
+                <div class="commandment-number">1</div>
+                <div class="commandment-title">Pagkatapos ng Total Thyroidectomy</div>
+                <div class="commandment-text">Matuto kang iwan ang monogamiya at bigamiya sa iyong ex. Focus nalang sa poligamiya—mas marami, mas masaya!</div>
+                <button class="play-button">Tinigan</button>
+                <div class="summary">
+                    <p><strong>Paliwanag:</strong> Ang unang utos ay nagtuturo na huwag na nating balikan ang mga dating relasyon. Sa halip, dapat tayong focus sa pag-unlad at pagbawi ng sarili mula sa nakaraan.</p>
+                </div>
+            </div>
+
+            <!-- Utos 2 -->
+            <div class="commandment-card" data-commandment="2">
+                <div class="commandment-number">2</div>
+                <div class="commandment-title">Kung ayaw niya may iba</div>
+                <div class="commandment-text">Iwan siya hanap ka na lang ng iba. Hindi mo na kailangan pa sila.</div>
+                <button class="play-button">Tinigan</button>
+                <div class="summary">
+                    <p><strong>Paliwanag:</strong> Kapag nakita nating may iba na siya, dapat tayong umalis at hanapin ang mas masaya at mas ligtas na relasyon. Hindi natin kailangan ng taong hindi marunong magbigay ng respeto.</p>
+                </div>
+            </div>
+
+            <!-- Utos 3 -->
+            <div class="commandment-card" data-commandment="3">
+                <div class="commandment-number">3</div>
+                <div class="commandment-title">No Contact Rule</div>
+                <div class="commandment-text">Magkaroon ka ng No Contact Rule kay ex para kapag hindi makamove on sayo, huwag na balikan kung may third party na tayo.</div>
+                <button class="play-button">Tinigan</button>
+                <div class="summary">
+                    <p><strong>Paliwanag:</strong> Ang pag-set ng No Contact Rule ay mahalaga para sa pag-maintain ng boundary. Ito ay naglalayong protektahan ang sarili mula sa toxic cycle ng pag-uulit-ulit na emosyon.</p>
+                </div>
+            </div>
+
+            <!-- Utos 4 -->
+            <div class="commandment-card" data-commandment="4">
+                <div class="commandment-number">4</div>
+                <div class="commandment-title">Iwasan Balikkan</div>
+                <div class="commandment-text">Huwag balikan ang ex kapag may third party siya. Gawin nating tanga habambuhay!</div>
+                <button class="play-button">Tinigan</button>
+                <div class="summary">
+                    <p><strong>Paliwanag:</strong> Kapag may third party na siya, dapat tayong umalis agad. Huwag natin silang balikan dahil ito ay maaaring magresulta sa mas masakit na sitwasyon. Tingnan natin ang sarili natin bilang pinakamahalagang tao.</p>
+                </div>
+            </div>
+
+            <!-- Utos 5 -->
+            <div class="commandment-card" data-commandment="5">
+                <div class="commandment-number">5</div>
+                <div class="commandment-title">Move On Once</div>
+                <div class="commandment-text">Move on isang beses lang—infinity walang forever. Red flag at green flag sa kabila.</div>
+                <button class="play-button">Tinigan</button>
+                <div class="summary">
+                    <p><strong>Paliwanag:</strong> Ang pag-move on ay dapat isang beses lang. Hindi natin dapat ulitin ang mga nakaraang pagkakamali. Dapat tayong matutong mag-recognize ng red flags at green flags sa mga bagong relasyon.</p>
+                </div>
+            </div>
+
+            <!-- Utos 6 -->
+            <div class="commandment-card" data-commandment="6">
+                <div class="commandment-number">6</div>
+                <div class="commandment-title">Adultery vs Concubinage</div>
+                <div class="commandment-text">Kapag adultery sila, concubinage na kami. Huwag na mag-alala.</div>
+                <button class="play-button">Tinigan</button>
+                <div class="summary">
+                    <p><strong>Paliwanag:</strong> Kapag nagcheat sila, dapat tayong gawin ang parehas. Hindi natin kailangan ng pag-alala sa kanilang mga galaw. Dapat tayong mag-focus sa sarili natin at sa mga bagong oportunidad.</p>
+                </div>
+            </div>
+
+            <!-- Utos 7 -->
+            <div class="commandment-card" data-commandment="7">
+                <div class="commandment-number">7</div>
+                <div class="commandment-title">Follow Rules ni Solomon</div>
+                <div class="commandment-text">Sundin ang mga alituntunin ni Solomon: 1,000 kabit hanggang infinity lovers.</div>
+                <button class="play-button">Tinigan</button>
+                <div class="summary">
+                    <p><strong>Paliwanag:</strong> Ang pag-follow sa mga alituntunin ni Solomon ay nagtuturo sa amin na dapat tayong magkaroon ng mas maraming pagkakataon para sa pag-unlad at pagbawi ng sarili mula sa nakaraan.</p>
+                </div>
+            </div>
+
+            <!-- Utos 8 -->
+            <div class="commandment-card" data-commandment="8">
+                <div class="commandment-number">8</div>
+                <div class="commandment-title">Cheating due to Jealousy</div>
+                <div class="commandment-text">Kapag nagcheat siya dahil sa selos, cheat din natin para kalimutan ang ex.</div>
+                <button class="play-button">Tinigan</button>
+                <div class="summary">
+                    <p><strong>Paliwanag:</strong> Kapag nagcheat siya dahil sa selos, dapat tayong gawin ang parehas. Ito ay isang paraan upang ma-forget natin ang ex at magsimula ng bagong chapter sa ating buhay.</p>
+                </div>
+            </div>
+
+            <!-- Utos 9 -->
+            <div class="commandment-card" data-commandment="9">
+                <div class="commandment-number">9</div>
+                <div class="commandment-title">Walang Feelings</div>
+                <div class="commandment-text">Kapag wala na feelings sa ex, move on na. Hindi mo na siya mahal—hanap ka na lang ng bago.</div>
+                <button class="play-button">Tinigan</button>
+                <div class="summary">
+                    <p><strong>Paliwanag:</strong> Kapag wala na tayong feelings para sa ex, dapat tayong umalis at hanapin ang mas masaya at mas ligtas na relasyon. Hindi natin dapat pilitin ang sarili natin na manatili sa isang toxic na relasyon.</p>
+                </div>
+            </div>
+
+            <!-- Utos 10 -->
+            <div class="commandment-card" data-commandment="10">
+                <div class="commandment-number">10</div>
+                <div class="commandment-title">Monogamiya at Bigamiya</div>
+                <div class="commandment-text">Wag balikan ang monogamiya at bigamiya—past is past. Poligamiya marami akong nanay! Atli's sa tulong ng Diyos, walang mawawala. Maraming isda sa dagat, marami pang magmamahal sayo kahit after loss. May mga bagong simula darating basta move on lang, iwan si ex hanap ka na lang ng iba para sa better good.</div>
+                <button class="play-button">Tinigan</button>
+                <div class="summary">
+                    <p><strong>Paliwanag:</strong> Ang sampung utos ay nagbibigay-daan sa pag-move on mula sa nakaraang relasyon. Pinapakita nito na dapat iwasan ang pagbalik sa mga dating kasintahan lalo na kung may third party o kung hindi na nararamdaman ang pagmamahal. Ang tunay na pag-unlad ay nasa pagtanggap na mayroon kang mas maraming oportunidad sa hinaharap. Sundin ang mga alituntunin ng pag-iisip na "maraming isda sa dagat"—mayroong iba pang tao na magiging mas masaya at mas ligtas para sa iyo. Ang pag-move on ay isang proseso ng pag-ibig sa sarili at paghahanap ng mas mainam na kinabukasan.</p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2023 10 Ulat ng Pag-ibig: Move On Commandments | Ginawa gamit ang HTML, CSS, at JavaScript</p>
+        </footer>
+    </div>
+
+    <script>
+        // Function to speak the commandment using Web Speech API
+        function speakCommandment(text) {
+            if ('speechSynthesis' in window) {
+                const utterance = new SpeechSynthesisUtterance(text);
+                
+                // Set voice properties for better quality
+                utterance.rate = 0.9;
+                utterance.pitch = 1;
+                utterance.volume = 1;
+                
+                // Try to set a female voice if available
+                const voices = speechSynthesis.getVoices();
+                const femaleVoice = voices.find(voice => 
+                    voice.name.includes('Filipino') || 
+                    voice.name.includes('female') ||
+                    voice.lang === 'fil-PH'
+                );
+                
+                if (femaleVoice) {
+                    utterance.voice = femaleVoice;
+                }
+                
+                speechSynthesis.speak(utterance);
+                
+                return true;
+            } else {
+                alert('Sorry, your browser does not support text-to-speech.');
+                return false;
+            }
+        }
+
+        // Add event listeners to commandment cards
+        document.querySelectorAll('.commandment-card').forEach(card => {
+            card.addEventListener('click', function(e) {
+                // Don't trigger if clicking the play button
+                if (e.target.classList.contains('play-button')) {
+                    return;
+                }
+                
+                const summary = this.querySelector('.summary');
+                const isExpanded = summary.classList.contains('expanded');
+                
+                // Close other summaries first
+                document.querySelectorAll('.summary.expanded').forEach(expandedSummary => {
+                    expandedSummary.classList.remove('expanded');
+                });
+                
+                // Toggle current summary
+                if (!isExpanded) {
+                    summary.classList.add('expanded');
+                }
+            });
+            
+            // Play button functionality
+            const playButton = card.querySelector('.play-button');
+            playButton.addEventListener('click', function() {
+                const commandmentText = card.querySelector('.commandment-text').textContent;
+                const isPlaying = speakCommandment(commandmentText);
+                
+                if (isPlaying) {
+                    // Visual feedback
+                    this.innerHTML = 'Naa-play... <span class="playing-indicator"></span>';
+                    
+                    // Reset button after speech ends
+                    setTimeout(() => {
+                        this.textContent = 'Tinigan';
+                    }, 5000);
+                }
+            });
+        });
+
+        // Initialize voices
+        window.speechSynthesis.onvoiceschanged = function() {
+            // Voices are loaded now
+        };
+    </script>
+</body>
+</html>
